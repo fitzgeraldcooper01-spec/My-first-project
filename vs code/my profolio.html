@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitzgerald Cooper | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: white;
+}
+
+header {
+    background: #111c32;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #eabf65;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #eabf65;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(120deg, #0b1120, #172c4d);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #eabf65;
+}
+
+.hero p {
+    color: #cbd5e1;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #eabf65;
+    color: #101827;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.section-title {
+    text-align: center;
+    color: #eabf65;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.9;
+    color: #cbd5e1;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #17243b;
+    padding: 30px;
+    border-radius: 10px;
+    border-bottom: 3px solid #eabf65;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card h3 {
+    color: #eabf65;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.contact {
+    background: #111c32;
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px;
+    color: #cbd5e1;
+}
+
+footer {
+    background: #080d18;
+    padding: 25px;
+    text-align: center;
+    color: #aaa;
+}
+
+footer span {
+    color: #eabf65;
+}
+
+#menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    #menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        padding-top: 20px;
+    }
+
+    nav.show {
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 12px 0;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Fitzgerald Cooper</div>
+
+    <button id="menu-btn" aria-label="Toggle navigation">☰</button>
+
+    <nav id="navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#business">Business</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Hello, I'm <span>Fitzgerald Cooper</span></h1>
+
+        <p>
+            A student of Apex University of Liberia,
+            an ambitious individual, and a local
+            business owner based in Pipeline, Liberia.
+            Welcome to my personal portfolio.
+        </p>
+
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-content">
+        <p>
+            My name is Fitzgerald Cooper. I am a student
+            of Apex University of Liberia and a local
+            business owner in Pipeline.
+
+            I am passionate about education, business,
+            personal development, and creating
+            opportunities for a better future.
+
+            I believe in hard work, determination,
+            discipline, and continuous learning.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">My Education</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Apex University of Liberia</h3>
+            <p>
+                I am currently pursuing my education
+                at Apex University of Liberia,
+                working toward my academic and
+                personal goals.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="business">
+    <h2 class="section-title">My Business</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Local Business Owner</h3>
+            <p>
+                I am a local business owner based
+                in Pipeline, Liberia.
+
+                Through business, I value hard work,
+                customer relationships, responsibility,
+                and entrepreneurship.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My Skills & Qualities</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Entrepreneurship</h3>
+            <p>Understanding business and identifying opportunities.</p>
+        </div>
+
+        <div class="card">
+            <h3>Communication</h3>
+            <p>Building good relationships with people.</p>
+        </div>
+
+        <div class="card">
+            <h3>Leadership</h3>
+            <p>Taking responsibility and working toward goals.</p>
+        </div>
+
+        <div class="card">
+            <h3>Learning</h3>
+            <p>Developing knowledge and improving my abilities.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <p>Name: Fitzgerald Cooper</p>
+    <p>Location: Pipeline, Liberia</p>
+    <p>Education: Apex University of Liberia</p>
+    <p>contacts: 0776079239/0880680677</p>
+
+    <p>
+        Thank you for visiting my personal portfolio.
+        I appreciate your interest.
+    </p>
+</section>
+
+<footer>
+    <p>
+        Copyright © 2026
+        <span>Fitzgerald Cooper</span>.
+        All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menu-btn");
+const navigation = document.getElementById("navigation");
+
+menuBtn.addEventListener("click", function() {
+    navigation.classList.toggle("show");
+});
+
+document.querySelectorAll("nav a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navigation.classList.remove("show");
+    });
+});
+</script>
+
+</body>
+</html>
